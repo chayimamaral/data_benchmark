@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/go-gota/gota v0.12.0
-	github.com/jackc/pgx/v5 v5.8.0
+	github.com/jackc/pgx/v5 v5.9.0
 )
 
 require (
